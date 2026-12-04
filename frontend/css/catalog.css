@@ -1,0 +1,17 @@
+[hidden]{display:none!important}
+:root{--ink:#18332f;--accent:#116653;--rule:#d3dfd8}
+body{background:#f4f6f1;color:var(--ink);font:16px/1.6 "Inter","Microsoft JhengHei",sans-serif}
+.shell{background:#163c35;color:white;padding:20px max(5vw,calc((100vw - 1160px)/2)) 0}
+.mast,.shell nav,#login,#user-panel{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.mast{justify-content:space-between}.brand{font:bold italic 42px Georgia;color:#faf5df;text-decoration:none}.brand span{font:600 15px sans-serif;margin-left:15px;letter-spacing:.12em}
+.shell nav{gap:26px;margin-top:16px}.shell nav a{padding:7px 0 10px;color:#dfebe7;text-decoration:none;border-bottom:3px solid transparent}
+.shell nav a[aria-current]{color:white;border-color:#e6c979}
+#login input{width:90px;background:#f5f7f1}button,input,select,textarea{font:inherit;border:1px solid #abbcb4;border-radius:5px;padding:7px 10px}
+button{background:var(--accent);color:white;border-color:var(--accent);cursor:pointer}button:hover{background:#0c493c}.shell button{background:#e6c979;color:#18332f;border:0}
+.container{max-width:1192px;margin:30px auto}.box{padding:clamp(16px,3vw,32px);border:1px solid var(--rule);border-radius:12px;overflow:auto}
+.box h2{font-size:clamp(22px,3vw,32px);letter-spacing:-.04em;border:0}.filter-row{padding-bottom:12px}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:18px}.product-card{border:1px solid var(--rule);border-radius:9px;padding:14px;display:flex;flex-direction:column;background:white}.product-card img,.noimage{width:100%;height:175px;object-fit:contain;background:#f5f5ef;border-radius:5px}.noimage{display:grid;place-items:center;color:#536258}
+.product-card h3{font-size:19px;margin:16px 0 2px}.product-card p{color:#455b52;flex:1}.price-text{color:#195b4b;font-size:19px}
+#feedback:not(:empty){max-width:1160px;margin:12px auto;padding:8px;background:#fff1cf}.estimate-box{padding:16px;background:#eff5ee;border-color:var(--rule)}
+th{background:#e4eee7;color:#19372d}td,th{padding:9px;text-align:left}td textarea{max-width:45vw}
+@media(max-width:600px){.container{margin:14px auto;padding:0 10px}.shell{padding:12px 15px 0}.brand{font-size:34px}.mast{gap:5px}.product-card button{font-size:14px}.filter-row label{width:100%}}

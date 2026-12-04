@@ -1,0 +1,83 @@
+[
+  {
+    "id": "P101",
+    "name": "Aero 靜音無線滑鼠",
+    "category": "輸入裝置",
+    "price": 890,
+    "specs": "雙模連線、靜音微動開關",
+    "is_active": true,
+    "image_url": "/assets/images/mouse.webp"
+  },
+  {
+    "id": "P102",
+    "name": "多功能雷射簡報筆",
+    "category": "簡報配件",
+    "price": 1290,
+    "specs": "紅光雷射、支援翻頁與音量控制",
+    "is_active": true,
+    "image_url": "/assets/images/presenter.webp"
+  },
+  {
+    "id": "P201",
+    "name": "高速雙介面隨身碟",
+    "category": "儲存裝置",
+    "price": 650,
+    "specs": "USB-A 與 Type-C 雙接頭、金屬防潑水外殼",
+    "is_active": true,
+    "image_url": "/assets/images/usb-drive.webp"
+  },
+  {
+    "id": "P202",
+    "name": "磁吸無線充電盤",
+    "category": "充電配件",
+    "price": 1190,
+    "specs": "15W 快充、支援 MagSafe 磁吸",
+    "is_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "P301",
+    "name": "旗艦降噪無線耳機",
+    "category": "音訊裝置",
+    "price": 3990,
+    "specs": "主動式降噪、30 小時續航",
+    "is_active": true,
+    "image_url": "/assets/images/headset.webp"
+  },
+  {
+    "id": "P302",
+    "name": "輕量化機械鍵盤",
+    "category": "輸入裝置",
+    "price": 2490,
+    "specs": "熱插拔軸體、三模無線連線",
+    "is_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "P401",
+    "name": "極輕薄商務筆電",
+    "category": "電腦主機",
+    "price": 32900,
+    "specs": "極窄邊框螢幕、原廠保護套",
+    "is_active": true,
+    "image_url": "/assets/images/laptop.webp"
+  },
+  {
+    "id": "P402",
+    "name": "多埠 Type-C 集線器",
+    "category": "擴充配件",
+    "price": 1490,
+    "specs": "HDMI 4K 輸出、PD 百瓦快充",
+    "is_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "P403",
+    "name": "環保玻璃隨行水瓶（新品禮贈）",
+    "category": "禮贈品（暫列）",
+    "price": null,
+    "specs": "原始資料未提供",
+    "is_active": false,
+    "image_url": "/assets/images/glass-bottle.webp"
+  }
+]
